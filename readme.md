@@ -26,7 +26,7 @@ Large-scale data processing project analyzing wars in the Lord of the Rings univ
 ├── docker-compose.yml          # Multi-container orchestration
 ├── hadoop.env                  # Hadoop configuration
 ├── Hadoop-Spark-assignment.ipynb # Analysis notebook
-├── shared_dir/                 # Data shared across containers
+├── datasets.zip                # Compressed datasets
 │   ├── War.json               # Wars dataset
 │   └── Weapon.json            # Weapons dataset
 └── README.md
@@ -77,10 +77,14 @@ Large-scale data processing project analyzing wars in the Lord of the Rings univ
 
 **Prerequisites:**
 - Docker & Docker Compose installed
-- War.json and Weapon.json in shared_dir/
+- Extract datasets.zip to shared_dir/
 
-**Launch Cluster:**
+**Setup:**
 ```bash
+# 1. Extract datasets
+unzip datasets.zip -d shared_dir/
+
+# 2. Launch cluster
 docker-compose up -d
 ```
 
